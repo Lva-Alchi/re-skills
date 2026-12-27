@@ -1,0 +1,26 @@
+# --- App-internal config (not part of the published skill tree) ---
+# .polydev/ holds this app's own skill/agent/rule config. The published copy
+# of every skill lives under skills/ — see AGENTS.md "Repo layout".
+.polydev/
+
+# --- Agent working notes (local only) ---
+AGENTS.md
+
+# --- Python artefacts from the skill test suites ---
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Scratch / lab output (never commit captured evidence) ---
+/tmp/
+*.log
+
+# --- Editors & OS noise ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
