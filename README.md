@@ -24,6 +24,7 @@ Read skills/cyber-security/SKILL.md and follow it for this task: <your task>
 | :--- | :--- | :--- | :--- |
 | [**cyber-security**](skills/cyber-security/SKILL.md) | Roadmap-based cyber security curriculum and working playbook: 12 modules from IT fundamentals to offensive/defensive security, 8 worked examples with real output, and 5 stdlib-only audit tools. | `SKILL.md` + modules, examples, reference, scripts, tests | ✅ Complete |
 | [**web-scraping**](skills/web-scraping/SKILL.md) | Production-grade web scraping for agents: tool selection matrix, escalation ladder, rate limiting, proxy strategy, and anti-bot handling. | `SKILL.md` | ✅ Complete |
+| [**web-constructor**](skills/web-constructor/SKILL.md) | Web project orchestrator: discovers specialist local skills, builds a dependency-aware skill graph, integrates implementation work, and runs an end-to-end audit. | `SKILL.md` | ✅ Complete |
 | [**Code-review**](skills/Code-review) | Code review guidance. | Single file | 🚧 Placeholder |
 
 > Status legend: ✅ complete · 🚧 placeholder (exists, content pending) · 🧪 experimental
